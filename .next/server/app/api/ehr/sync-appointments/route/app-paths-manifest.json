@@ -1,0 +1,3 @@
+{
+  "/api/ehr/sync-appointments/route": "app/api/ehr/sync-appointments/route.js"
+}

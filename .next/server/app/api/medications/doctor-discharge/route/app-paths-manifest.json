@@ -1,0 +1,3 @@
+{
+  "/api/medications/doctor-discharge/route": "app/api/medications/doctor-discharge/route.js"
+}

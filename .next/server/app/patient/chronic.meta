@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/patient/layout,_N_T_/patient/chronic/layout,_N_T_/patient/chronic/page,_N_T_/patient/chronic"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/patient/chronic/__PAGE__",
+    "/patient/chronic",
+    "/patient",
+    "/_index",
+    "/_head"
+  ]
+}

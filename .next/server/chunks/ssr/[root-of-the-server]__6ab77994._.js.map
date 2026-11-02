@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../app/chat/care/page.js"],"sourcesContent":["import { redirect } from \"next/navigation\";\n\nexport default function LegacyCareChatRoute() {\n  redirect(\"/chat\");\n}\n"],"names":[],"mappings":"8VAAA,EAAA,CAAA,CAAA,OAAA,IAAA,EAAA,EAAA,CAAA,CAAA,OAEe,SAAS,IACtB,CAAA,EAAA,EAAA,QAAA,AAAQ,EAAC,QACX"}

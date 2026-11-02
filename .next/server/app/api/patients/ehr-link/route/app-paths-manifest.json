@@ -1,0 +1,3 @@
+{
+  "/api/patients/ehr-link/route": "app/api/patients/ehr-link/route.js"
+}

@@ -1,0 +1,3 @@
+module.exports=[30343,a=>{"use strict";var b=a.i(7997);function c(){return(0,b.jsxs)("div",{className:"min-h-[50vh] flex flex-col items-center justify-center gap-3 text-slate-500 text-sm",children:[(0,b.jsx)("div",{className:"h-10 w-10 rounded-full border-2 border-teal-200 border-t-teal-600 animate-spin","aria-hidden":!0}),(0,b.jsx)("p",{children:"Loading…"})]})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=app_loading_0ab2889c.js.map

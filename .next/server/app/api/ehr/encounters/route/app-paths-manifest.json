@@ -1,0 +1,3 @@
+{
+  "/api/ehr/encounters/route": "app/api/ehr/encounters/route.js"
+}

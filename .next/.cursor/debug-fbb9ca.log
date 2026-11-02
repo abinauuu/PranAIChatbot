@@ -1,0 +1,1 @@
+{"sessionId":"fbb9ca","runId":"post-fix","hypothesisId":"H4","location":"postcss.config.mjs:load","message":"tailwind resolve from postcss config directory","data":{"cwd":"C:\\INTERN\\pat","postcssConfigDir":"C:\\INTERN\\pat\\.next","tailwindResolved":"[project]/node_modules/tailwindcss/dist/lib.js [postcss] (ecmascript)","tailwindErr":null},"timestamp":1793660093398}

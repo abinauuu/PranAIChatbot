@@ -1,0 +1,3 @@
+{
+  "/api/lab-reports/ingest/route": "app/api/lab-reports/ingest/route.js"
+}

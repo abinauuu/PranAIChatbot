@@ -1,0 +1,3 @@
+module.exports=[99430,a=>{"use strict";var b=a.i(7997);function c(){return(0,b.jsx)("div",{className:"min-h-screen flex items-center justify-center bg-slate-50 text-slate-500 text-sm",children:(0,b.jsxs)("div",{className:"flex flex-col items-center gap-3",children:[(0,b.jsx)("div",{className:"h-10 w-10 rounded-full border-2 border-teal-200 border-t-teal-600 animate-spin","aria-hidden":!0}),(0,b.jsx)("p",{children:"Loading registration…"})]})})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=app_patient_register_loading_922ccadf.js.map

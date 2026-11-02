@@ -1,0 +1,3 @@
+{
+  "/api/medications/ehr-import/route": "app/api/medications/ehr-import/route.js"
+}

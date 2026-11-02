@@ -22,6 +22,20 @@ describe('resolveNextAuthSecret', () => {
     process.env.NEXTAUTH_SECRET = oldSecret;
   });
 
+  it('does not throw during the production build phase when secret missing', () => {
+    const oldNodeEnv = process.env.NODE_ENV;
+    const oldSecret = process.env.NEXTAUTH_SECRET;
+    const oldPhase = process.env.NEXT_PHASE;
+    process.env.NODE_ENV = 'production';
+    process.env.NEXT_PHASE = 'phase-production-build';
+    delete process.env.NEXTAUTH_SECRET;
+    expect(resolveNextAuthSecret()).toBe('dev-only-nextauth-secret');
+    process.env.NODE_ENV = oldNodeEnv;
+    process.env.NEXTAUTH_SECRET = oldSecret;
+    if (oldPhase === undefined) delete process.env.NEXT_PHASE;
+    else process.env.NEXT_PHASE = oldPhase;
+  });
+
   it('uses dev fallback when unset outside production', () => {
     const oldNodeEnv = process.env.NODE_ENV;
     const oldSecret = process.env.NEXTAUTH_SECRET;

@@ -1,0 +1,3 @@
+{
+  "/api/webhooks/ehr/cache-invalidate/route": "app/api/webhooks/ehr/cache-invalidate/route.js"
+}

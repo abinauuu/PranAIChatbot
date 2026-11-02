@@ -1,0 +1,4 @@
+module.exports=[74609,e=>{"use strict";var t=e.i(22734),r=e.i(14747);let n=null;function o(e){return String(e||"").toLowerCase().split(/[^a-z0-9]+/g).filter(e=>e.length>2)}function s(e,i=3){let l=o(e);if(0===l.length)return"";let u=function(){if(n)return n;try{let e=r.default.join(process.cwd(),"scripts","knowledge_base.json"),o=t.default.readFileSync(e,"utf8"),s=JSON.parse(o);n=Array.isArray(s)?s:[]}catch{n=[]}return n}(),a=new Set(l),f=[];for(let e of u){if(!e||"object"!=typeof e)continue;let t="string"==typeof e.question?e.question:"",r="string"==typeof e.answer?e.answer:"",n=o(`${t} ${r}`),s=0;for(let e of n)a.has(e)&&(s+=1);s>0&&f.push({entry:e,score:s})}f.sort((e,t)=>t.score-e.score);let c=f.slice(0,Math.max(1,i));return 0===c.length?"":c.map(({entry:e})=>{let t=e.question||"",r=e.answer||"";return`Q: ${t}
+A: ${r}`}).join("\n\n")}e.s(["retrieveLocalKnowledgeContext",()=>s])}];
+
+//# sourceMappingURL=lib_ai_localKnowledgeFallback_13110ab9.js.map

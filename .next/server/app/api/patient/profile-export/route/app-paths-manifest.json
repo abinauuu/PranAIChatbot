@@ -1,0 +1,3 @@
+{
+  "/api/patient/profile-export/route": "app/api/patient/profile-export/route.js"
+}

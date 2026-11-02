@@ -1,0 +1,3 @@
+{
+  "/api/webhooks/ehr/fhir-subscription/route": "app/api/webhooks/ehr/fhir-subscription/route.js"
+}

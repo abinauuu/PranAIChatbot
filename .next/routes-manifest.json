@@ -1,0 +1,814 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:path*",
+      "headers": [
+        {
+          "key": "X-DNS-Prefetch-Control",
+          "value": "on"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
+      ],
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))?(?:/)?$"
+    }
+  ],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/admin/doctors/[id]",
+      "regex": "^/api/admin/doctors/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/admin/doctors/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/admin/patients/[id]",
+      "regex": "^/api/admin/patients/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/admin/patients/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/appointments/[id]",
+      "regex": "^/api/appointments/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/appointments/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/auth/[...nextauth]",
+      "regex": "^/api/auth/(.+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPnextauth": "nxtPnextauth"
+      },
+      "namedRegex": "^/api/auth/(?<nxtPnextauth>.+?)(?:/)?$"
+    },
+    {
+      "page": "/api/chats/[id]",
+      "regex": "^/api/chats/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/chats/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/patient-documents/[id]",
+      "regex": "^/api/patient\\-documents/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/patient\\-documents/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/api/patient-documents/[id]/acknowledge",
+      "regex": "^/api/patient\\-documents/([^/]+?)/acknowledge(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/patient\\-documents/(?<nxtPid>[^/]+?)/acknowledge(?:/)?$"
+    },
+    {
+      "page": "/api/test-results/file/[id]",
+      "regex": "^/api/test\\-results/file/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/test\\-results/file/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/doctor/patient/[id]",
+      "regex": "^/doctor/patient/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/doctor/patient/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/admin/doctors",
+      "regex": "^/api/admin/doctors(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/doctors(?:/)?$"
+    },
+    {
+      "page": "/api/admin/ehr-health",
+      "regex": "^/api/admin/ehr\\-health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/ehr\\-health(?:/)?$"
+    },
+    {
+      "page": "/api/admin/hospitals",
+      "regex": "^/api/admin/hospitals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/hospitals(?:/)?$"
+    },
+    {
+      "page": "/api/admin/patients",
+      "regex": "^/api/admin/patients(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/patients(?:/)?$"
+    },
+    {
+      "page": "/api/analyze-document",
+      "regex": "^/api/analyze\\-document(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/analyze\\-document(?:/)?$"
+    },
+    {
+      "page": "/api/appointments",
+      "regex": "^/api/appointments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/appointments(?:/)?$"
+    },
+    {
+      "page": "/api/auth/login",
+      "regex": "^/api/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/reset-password",
+      "regex": "^/api/auth/reset\\-password(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/reset\\-password(?:/)?$"
+    },
+    {
+      "page": "/api/availability/slots",
+      "regex": "^/api/availability/slots(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/availability/slots(?:/)?$"
+    },
+    {
+      "page": "/api/booking/checkout",
+      "regex": "^/api/booking/checkout(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/booking/checkout(?:/)?$"
+    },
+    {
+      "page": "/api/booking/complete",
+      "regex": "^/api/booking/complete(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/booking/complete(?:/)?$"
+    },
+    {
+      "page": "/api/booking-conversation-summary",
+      "regex": "^/api/booking\\-conversation\\-summary(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/booking\\-conversation\\-summary(?:/)?$"
+    },
+    {
+      "page": "/api/cancer-care",
+      "regex": "^/api/cancer\\-care(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cancer\\-care(?:/)?$"
+    },
+    {
+      "page": "/api/chat",
+      "regex": "^/api/chat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/chat(?:/)?$"
+    },
+    {
+      "page": "/api/chat/workflow-state",
+      "regex": "^/api/chat/workflow\\-state(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/chat/workflow\\-state(?:/)?$"
+    },
+    {
+      "page": "/api/chats",
+      "regex": "^/api/chats(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/chats(?:/)?$"
+    },
+    {
+      "page": "/api/clinical-handoff",
+      "regex": "^/api/clinical\\-handoff(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/clinical\\-handoff(?:/)?$"
+    },
+    {
+      "page": "/api/complications",
+      "regex": "^/api/complications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/complications(?:/)?$"
+    },
+    {
+      "page": "/api/cron/reminders",
+      "regex": "^/api/cron/reminders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cron/reminders(?:/)?$"
+    },
+    {
+      "page": "/api/cron/sync-appointments",
+      "regex": "^/api/cron/sync\\-appointments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cron/sync\\-appointments(?:/)?$"
+    },
+    {
+      "page": "/api/cron/sync-availability",
+      "regex": "^/api/cron/sync\\-availability(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cron/sync\\-availability(?:/)?$"
+    },
+    {
+      "page": "/api/cron/vaccination-reminders",
+      "regex": "^/api/cron/vaccination\\-reminders(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/cron/vaccination\\-reminders(?:/)?$"
+    },
+    {
+      "page": "/api/detect-complications",
+      "regex": "^/api/detect\\-complications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/detect\\-complications(?:/)?$"
+    },
+    {
+      "page": "/api/diagnose",
+      "regex": "^/api/diagnose(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/diagnose(?:/)?$"
+    },
+    {
+      "page": "/api/doctor/auth",
+      "regex": "^/api/doctor/auth(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/doctor/auth(?:/)?$"
+    },
+    {
+      "page": "/api/doctor/chronic-overview",
+      "regex": "^/api/doctor/chronic\\-overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/doctor/chronic\\-overview(?:/)?$"
+    },
+    {
+      "page": "/api/doctor/me",
+      "regex": "^/api/doctor/me(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/doctor/me(?:/)?$"
+    },
+    {
+      "page": "/api/doctors",
+      "regex": "^/api/doctors(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/doctors(?:/)?$"
+    },
+    {
+      "page": "/api/ehr/diagnostic-reports",
+      "regex": "^/api/ehr/diagnostic\\-reports(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ehr/diagnostic\\-reports(?:/)?$"
+    },
+    {
+      "page": "/api/ehr/encounters",
+      "regex": "^/api/ehr/encounters(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ehr/encounters(?:/)?$"
+    },
+    {
+      "page": "/api/ehr/sync-appointments",
+      "regex": "^/api/ehr/sync\\-appointments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/ehr/sync\\-appointments(?:/)?$"
+    },
+    {
+      "page": "/api/emergency-cases",
+      "regex": "^/api/emergency\\-cases(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/emergency\\-cases(?:/)?$"
+    },
+    {
+      "page": "/api/followups",
+      "regex": "^/api/followups(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/followups(?:/)?$"
+    },
+    {
+      "page": "/api/handoffs",
+      "regex": "^/api/handoffs(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/handoffs(?:/)?$"
+    },
+    {
+      "page": "/api/health",
+      "regex": "^/api/health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/health(?:/)?$"
+    },
+    {
+      "page": "/api/hospitals",
+      "regex": "^/api/hospitals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/hospitals(?:/)?$"
+    },
+    {
+      "page": "/api/i18n/scripted-bundle",
+      "regex": "^/api/i18n/scripted\\-bundle(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/i18n/scripted\\-bundle(?:/)?$"
+    },
+    {
+      "page": "/api/instructions",
+      "regex": "^/api/instructions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/instructions(?:/)?$"
+    },
+    {
+      "page": "/api/insurance/verify",
+      "regex": "^/api/insurance/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/insurance/verify(?:/)?$"
+    },
+    {
+      "page": "/api/lab-reports/ingest",
+      "regex": "^/api/lab\\-reports/ingest(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/lab\\-reports/ingest(?:/)?$"
+    },
+    {
+      "page": "/api/maternal-care",
+      "regex": "^/api/maternal\\-care(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/maternal\\-care(?:/)?$"
+    },
+    {
+      "page": "/api/medications",
+      "regex": "^/api/medications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/medications(?:/)?$"
+    },
+    {
+      "page": "/api/medications/discharge-sync",
+      "regex": "^/api/medications/discharge\\-sync(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/medications/discharge\\-sync(?:/)?$"
+    },
+    {
+      "page": "/api/medications/doctor-discharge",
+      "regex": "^/api/medications/doctor\\-discharge(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/medications/doctor\\-discharge(?:/)?$"
+    },
+    {
+      "page": "/api/medications/ehr-import",
+      "regex": "^/api/medications/ehr\\-import(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/medications/ehr\\-import(?:/)?$"
+    },
+    {
+      "page": "/api/medications/reconciliation",
+      "regex": "^/api/medications/reconciliation(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/medications/reconciliation(?:/)?$"
+    },
+    {
+      "page": "/api/medications/snapshots",
+      "regex": "^/api/medications/snapshots(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/medications/snapshots(?:/)?$"
+    },
+    {
+      "page": "/api/mental-health-assessments",
+      "regex": "^/api/mental\\-health\\-assessments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/mental\\-health\\-assessments(?:/)?$"
+    },
+    {
+      "page": "/api/metrics/vitals",
+      "regex": "^/api/metrics/vitals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/metrics/vitals(?:/)?$"
+    },
+    {
+      "page": "/api/mood-check-ins",
+      "regex": "^/api/mood\\-check\\-ins(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/mood\\-check\\-ins(?:/)?$"
+    },
+    {
+      "page": "/api/notifications/dispatch",
+      "regex": "^/api/notifications/dispatch(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/notifications/dispatch(?:/)?$"
+    },
+    {
+      "page": "/api/pathways/progress",
+      "regex": "^/api/pathways/progress(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/pathways/progress(?:/)?$"
+    },
+    {
+      "page": "/api/patient/care-workflows",
+      "regex": "^/api/patient/care\\-workflows(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/patient/care\\-workflows(?:/)?$"
+    },
+    {
+      "page": "/api/patient/chronic-overview",
+      "regex": "^/api/patient/chronic\\-overview(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/patient/chronic\\-overview(?:/)?$"
+    },
+    {
+      "page": "/api/patient/consent-audit",
+      "regex": "^/api/patient/consent\\-audit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/patient/consent\\-audit(?:/)?$"
+    },
+    {
+      "page": "/api/patient/profile-export",
+      "regex": "^/api/patient/profile\\-export(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/patient/profile\\-export(?:/)?$"
+    },
+    {
+      "page": "/api/patient-documents",
+      "regex": "^/api/patient\\-documents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/patient\\-documents(?:/)?$"
+    },
+    {
+      "page": "/api/patients",
+      "regex": "^/api/patients(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/patients(?:/)?$"
+    },
+    {
+      "page": "/api/patients/ehr-link",
+      "regex": "^/api/patients/ehr\\-link(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/patients/ehr\\-link(?:/)?$"
+    },
+    {
+      "page": "/api/payments",
+      "regex": "^/api/payments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/payments(?:/)?$"
+    },
+    {
+      "page": "/api/payments/intent",
+      "regex": "^/api/payments/intent(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/payments/intent(?:/)?$"
+    },
+    {
+      "page": "/api/prescriptions",
+      "regex": "^/api/prescriptions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/prescriptions(?:/)?$"
+    },
+    {
+      "page": "/api/providers",
+      "regex": "^/api/providers(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/providers(?:/)?$"
+    },
+    {
+      "page": "/api/recovery/complications",
+      "regex": "^/api/recovery/complications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/recovery/complications(?:/)?$"
+    },
+    {
+      "page": "/api/recovery-plans",
+      "regex": "^/api/recovery\\-plans(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/recovery\\-plans(?:/)?$"
+    },
+    {
+      "page": "/api/referrals",
+      "regex": "^/api/referrals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/referrals(?:/)?$"
+    },
+    {
+      "page": "/api/symptom-structure",
+      "regex": "^/api/symptom\\-structure(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/symptom\\-structure(?:/)?$"
+    },
+    {
+      "page": "/api/test-results",
+      "regex": "^/api/test\\-results(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/test\\-results(?:/)?$"
+    },
+    {
+      "page": "/api/test-results/upload",
+      "regex": "^/api/test\\-results/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/test\\-results/upload(?:/)?$"
+    },
+    {
+      "page": "/api/translate",
+      "regex": "^/api/translate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/translate(?:/)?$"
+    },
+    {
+      "page": "/api/triage-step",
+      "regex": "^/api/triage\\-step(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/triage\\-step(?:/)?$"
+    },
+    {
+      "page": "/api/vaccinations",
+      "regex": "^/api/vaccinations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vaccinations(?:/)?$"
+    },
+    {
+      "page": "/api/visits",
+      "regex": "^/api/visits(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/visits(?:/)?$"
+    },
+    {
+      "page": "/api/vitals",
+      "regex": "^/api/vitals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vitals(?:/)?$"
+    },
+    {
+      "page": "/api/webhooks/ehr/cache-invalidate",
+      "regex": "^/api/webhooks/ehr/cache\\-invalidate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/webhooks/ehr/cache\\-invalidate(?:/)?$"
+    },
+    {
+      "page": "/api/webhooks/ehr/fhir-subscription",
+      "regex": "^/api/webhooks/ehr/fhir\\-subscription(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/webhooks/ehr/fhir\\-subscription(?:/)?$"
+    },
+    {
+      "page": "/api/webhooks/payments/razorpay",
+      "regex": "^/api/webhooks/payments/razorpay(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/webhooks/payments/razorpay(?:/)?$"
+    },
+    {
+      "page": "/api/webhooks/payments/stripe",
+      "regex": "^/api/webhooks/payments/stripe(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/webhooks/payments/stripe(?:/)?$"
+    },
+    {
+      "page": "/api/webhooks/twilio/message-status",
+      "regex": "^/api/webhooks/twilio/message\\-status(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/webhooks/twilio/message\\-status(?:/)?$"
+    },
+    {
+      "page": "/chat",
+      "regex": "^/chat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/chat(?:/)?$"
+    },
+    {
+      "page": "/chat/care",
+      "regex": "^/chat/care(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/chat/care(?:/)?$"
+    },
+    {
+      "page": "/doctor/dashboard",
+      "regex": "^/doctor/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor/dashboard(?:/)?$"
+    },
+    {
+      "page": "/doctor/dashboard/chronic",
+      "regex": "^/doctor/dashboard/chronic(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor/dashboard/chronic(?:/)?$"
+    },
+    {
+      "page": "/doctor/login",
+      "regex": "^/doctor/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/doctor/login(?:/)?$"
+    },
+    {
+      "page": "/patient/appointments",
+      "regex": "^/patient/appointments(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/appointments(?:/)?$"
+    },
+    {
+      "page": "/patient/appointments/book",
+      "regex": "^/patient/appointments/book(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/appointments/book(?:/)?$"
+    },
+    {
+      "page": "/patient/cancer-care",
+      "regex": "^/patient/cancer\\-care(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/cancer\\-care(?:/)?$"
+    },
+    {
+      "page": "/patient/care",
+      "regex": "^/patient/care(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/care(?:/)?$"
+    },
+    {
+      "page": "/patient/chronic",
+      "regex": "^/patient/chronic(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/chronic(?:/)?$"
+    },
+    {
+      "page": "/patient/consent",
+      "regex": "^/patient/consent(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/consent(?:/)?$"
+    },
+    {
+      "page": "/patient/history",
+      "regex": "^/patient/history(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/history(?:/)?$"
+    },
+    {
+      "page": "/patient/instructions",
+      "regex": "^/patient/instructions(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/instructions(?:/)?$"
+    },
+    {
+      "page": "/patient/insurance",
+      "regex": "^/patient/insurance(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/insurance(?:/)?$"
+    },
+    {
+      "page": "/patient/maternal-health",
+      "regex": "^/patient/maternal\\-health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/maternal\\-health(?:/)?$"
+    },
+    {
+      "page": "/patient/medications",
+      "regex": "^/patient/medications(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/medications(?:/)?$"
+    },
+    {
+      "page": "/patient/mental-health",
+      "regex": "^/patient/mental\\-health(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/mental\\-health(?:/)?$"
+    },
+    {
+      "page": "/patient/monitor",
+      "regex": "^/patient/monitor(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/monitor(?:/)?$"
+    },
+    {
+      "page": "/patient/profile",
+      "regex": "^/patient/profile(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/profile(?:/)?$"
+    },
+    {
+      "page": "/patient/records",
+      "regex": "^/patient/records(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/records(?:/)?$"
+    },
+    {
+      "page": "/patient/recovery",
+      "regex": "^/patient/recovery(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/recovery(?:/)?$"
+    },
+    {
+      "page": "/patient/referrals",
+      "regex": "^/patient/referrals(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/referrals(?:/)?$"
+    },
+    {
+      "page": "/patient/register",
+      "regex": "^/patient/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/register(?:/)?$"
+    },
+    {
+      "page": "/patient/specialists",
+      "regex": "^/patient/specialists(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/specialists(?:/)?$"
+    },
+    {
+      "page": "/patient/surgery",
+      "regex": "^/patient/surgery(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/surgery(?:/)?$"
+    },
+    {
+      "page": "/patient/vaccinations",
+      "regex": "^/patient/vaccinations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/patient/vaccinations(?:/)?$"
+    },
+    {
+      "page": "/register",
+      "regex": "^/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register(?:/)?$"
+    },
+    {
+      "page": "/visit",
+      "regex": "^/visit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/visit(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

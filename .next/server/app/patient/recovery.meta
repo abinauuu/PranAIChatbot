@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/patient/layout,_N_T_/patient/recovery/layout,_N_T_/patient/recovery/page,_N_T_/patient/recovery"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/patient/recovery/__PAGE__",
+    "/patient/recovery",
+    "/patient",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,3 @@
+{
+  "/api/cron/vaccination-reminders/route": "app/api/cron/vaccination-reminders/route.js"
+}

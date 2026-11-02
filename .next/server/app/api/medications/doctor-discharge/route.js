@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/medications/doctor-discharge/route.js")
+R.c("server/chunks/node_modules_bcryptjs_index_42ebb250.js")
+R.c("server/chunks/node_modules_next_f5199d09._.js")
+R.c("server/chunks/[root-of-the-server]__d42642f9._.js")
+R.c("server/chunks/node_modules_next_f2da0d3e._.js")
+R.c("server/chunks/[root-of-the-server]__f14b6fee._.js")
+R.c("server/chunks/[root-of-the-server]__551271ba._.js")
+R.c("server/chunks/ce889_server_app_api_medications_doctor-discharge_route_actions_be41be85.js")
+R.m(27547)
+module.exports=R.m(27547).exports
