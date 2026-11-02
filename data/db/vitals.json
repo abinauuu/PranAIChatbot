@@ -1,0 +1,20 @@
+[
+  {
+    "id": "mlco9rdf2iou67dgk1m",
+    "patientId": "mkocpbol6d5wlgikdu6",
+    "type": "heart_rate",
+    "value": "75",
+    "unit": "bpm",
+    "date": "2026-02-07T18:53:19.443Z",
+    "createdAt": "2026-02-07T18:53:19.443Z"
+  },
+  {
+    "id": "mlkmavzo4crnf64zn0h",
+    "patientId": "mleiw7b6fiji4ywrw67",
+    "type": "glucose",
+    "value": "100",
+    "unit": "mg/dL",
+    "date": "2026-02-13T08:20:22.260Z",
+    "createdAt": "2026-02-13T08:20:22.260Z"
+  }
+]

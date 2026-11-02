@@ -1,0 +1,25 @@
+Next.js
+React
+Tailwind CSS
+Framer Motion
+Lucide React
+React Markdown
+PostgreSQL
+Prisma
+NextAuth.js
+bcryptjs
+Vercel AI SDK
+LlamaIndex.TS 
+Pinecone 
+Neo4j AuraDB 
+Inngest 
+Transformers.js
+Natural
+pdf2json
+pdfjs-dist
+csv-parser
+csvtojson
+Nodemailer
+i18next
+fs-extra
+glob

@@ -1,0 +1,192 @@
+[
+  {
+    "id": "mndrgv8fqk6mv7zsond",
+    "patientId": null,
+    "symptoms": "e2e triage probe",
+    "summary": "automated test",
+    "severity": "emergency",
+    "source": "triage",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-03-30T22:30:00.730Z",
+    "updatedAt": "2026-03-30T22:30:00.737Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-03-30T22:30:00.737Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mndrh8yl7e6xcbaanm",
+    "patientId": null,
+    "symptoms": "e2e triage probe",
+    "summary": "automated test",
+    "severity": "emergency",
+    "source": "triage",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-03-30T22:30:18.523Z",
+    "updatedAt": "2026-03-30T22:30:18.525Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-03-30T22:30:18.525Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mndrztboyutb8zk6vrh",
+    "patientId": null,
+    "symptoms": "e2e triage probe",
+    "summary": "automated test",
+    "severity": "emergency",
+    "source": "triage",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-03-30T22:44:44.722Z",
+    "updatedAt": "2026-03-30T22:44:44.725Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-03-30T22:44:44.725Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mndw3pfa7mkl43ttoo",
+    "patientId": null,
+    "symptoms": "e2e triage probe",
+    "summary": "automated test",
+    "severity": "emergency",
+    "source": "triage",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-03-31T00:39:44.756Z",
+    "updatedAt": "2026-03-31T00:39:44.761Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-03-31T00:39:44.761Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mndy9srlrjs55aq7kb",
+    "patientId": null,
+    "symptoms": "e2e triage probe",
+    "summary": "automated test",
+    "severity": "emergency",
+    "source": "triage",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-03-31T01:40:28.236Z",
+    "updatedAt": "2026-03-31T01:40:28.299Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-03-31T01:40:28.299Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mnlxlkyp7z3dz69x8bl",
+    "patientId": "cmnlskll20000l9s1y64sqfmo",
+    "symptoms": "chest pain",
+    "summary": "Possible cardiac event or other serious condition; chest pain requires immediate evaluation.",
+    "severity": "emergency",
+    "source": "diagnose",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-04-05T15:43:47.807Z",
+    "updatedAt": "2026-04-05T15:43:47.810Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-04-05T15:43:47.810Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mnmix8odswxo6hufqpm",
+    "patientId": "cmnlskll20000l9s1y64sqfmo",
+    "symptoms": "Symptom duration: 2–8 weeks. Main concern: headache (Q: Is the headache sudden, severe, or the worst you've ever experienced? A: Yes. Q: Have you noticed any changes in your vision, such as blurriness, double vision, or loss of vision? A: Yes. Q: Have you experienced any nausea, vomiting, or sensitivity to light along with the headache? A: No. Q: Have you had any difficulty speaking, weakness on one side of your body, or trouble with balance or coordination? A: No. Q: Have you had any recent head injury or trauma before the headache started? A: Yes. Q: Was the head injury severe enough that you lost consciousness or felt confused afterward? A: Yes)",
+    "summary": "Sudden severe headache with vision changes following head trauma with loss of consciousness; possible intracranial hemorrhage or traumatic brain injury.",
+    "severity": "emergency",
+    "source": "diagnose",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-04-06T01:40:43.686Z",
+    "updatedAt": "2026-04-06T01:40:43.695Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-04-06T01:40:43.695Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mnto2sdb73aifctsk3u",
+    "patientId": "cmnlskll20000l9s1y64sqfmo",
+    "symptoms": "Symptom duration: 2–8 weeks. Main concern: headache (Q: Is the headache sudden, severe, or the worst you've ever experienced? A: Yes. Q: Have you noticed any changes in your vision, such as blurriness, double vision, or loss of vision? A: Yes. Q: Have you experienced any nausea, vomiting, or sensitivity to light along with the headache? A: Yes. Q: Have you had any weakness, numbness, or difficulty speaking or understanding speech? A: Yes)",
+    "summary": "Sudden severe headache with vision changes, nausea, neurological deficits—possible intracranial hemorrhage or mass effect.",
+    "severity": "emergency",
+    "source": "diagnose",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-04-11T01:39:23.804Z",
+    "updatedAt": "2026-04-11T01:39:23.812Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-04-11T01:39:23.812Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mnto3i14rpjm0myszwd",
+    "patientId": null,
+    "symptoms": "Symptom summary (for your visit):\n\nheadache: sudden, severe, worst ever\nduration: 2–8 weeks\nmore about symptoms: vision changes, nausea, vomiting, light sensitivity, weakness/numbness, speech difficulty\nurgent finding: sudden severe headache with neurological changes",
+    "summary": "Sudden severe headache with neurological deficits (vision changes, weakness, speech difficulty) lasting weeks may indicate serious vascular or intracranial issue.",
+    "severity": "emergency",
+    "source": "diagnose",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-04-11T01:39:57.060Z",
+    "updatedAt": "2026-04-11T01:39:57.066Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-04-11T01:39:57.066Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  },
+  {
+    "id": "mnto8a57m6mlz8qpdr",
+    "patientId": null,
+    "symptoms": "Symptom summary (for your visit):\n\nheadache: sudden, severe, worst ever\nduration: 2–8 weeks\nmore about symptoms: vision changes, nausea, vomiting, light sensitivity, weakness/numbness, speech difficulty\nurgent finding: sudden severe headache with neurological changes",
+    "summary": "Sudden severe headache with neurological deficits (vision changes, weakness, speech difficulty) suggests possible intracranial hemorrhage, aneurysm, or stroke.",
+    "severity": "emergency",
+    "source": "diagnose",
+    "language": "en",
+    "status": "open",
+    "createdAt": "2026-04-11T01:43:40.122Z",
+    "updatedAt": "2026-04-11T01:43:40.126Z",
+    "callCenter": {
+      "ok": false,
+      "ticketId": null,
+      "attemptedAt": "2026-04-11T01:43:40.126Z",
+      "error": "CALLCENTER_WEBHOOK_URL_not_set"
+    },
+    "contact": null
+  }
+]

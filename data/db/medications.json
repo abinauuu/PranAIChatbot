@@ -1,0 +1,49 @@
+[
+  {
+    "id": "med_1",
+    "patientId": "mleiw7b6fiji4ywrw67",
+    "name": "Lisinopril",
+    "dosage": "10mg",
+    "frequency": "Once daily",
+    "status": "active",
+    "source": "home",
+    "startDate": "2026-01-01",
+    "prescribedBy": "Dr. Smith"
+  },
+  {
+    "id": "med_2",
+    "patientId": "mleiw7b6fiji4ywrw67",
+    "name": "Atorvastatin",
+    "dosage": "20mg",
+    "frequency": "At bedtime",
+    "status": "active",
+    "source": "home",
+    "startDate": "2026-01-15",
+    "prescribedBy": "Dr. Smith"
+  },
+  {
+    "id": "med_3",
+    "patientId": "mleiw7b6fiji4ywrw67",
+    "name": "Oxycodone",
+    "dosage": "5mg",
+    "frequency": "Every 4-6 hours as needed for pain",
+    "status": "active",
+    "source": "discharge",
+    "startDate": "2026-02-10",
+    "endDate": "2026-02-17",
+    "prescribedBy": "Hospital Discharge Team",
+    "notes": "Do not drive while taking. Wean off as pain improves."
+  },
+  {
+    "id": "med_4",
+    "patientId": "mleiw7b6fiji4ywrw67",
+    "name": "Lisinopril",
+    "dosage": "5mg",
+    "frequency": "Once daily",
+    "status": "recommended",
+    "source": "discharge",
+    "startDate": "2026-02-10",
+    "prescribedBy": "Hospital Discharge Team",
+    "notes": "Reduced dosage due to post-op blood pressure changes."
+  }
+]

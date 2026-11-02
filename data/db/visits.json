@@ -1,0 +1,13 @@
+[
+  {
+    "id": "b2801b16-33d7-4a86-879b-513a833cc8bd",
+    "patientId": "mkaypr8pl864i1x9kh",
+    "doctorId": "doc123",
+    "date": "2026-02-07T21:06:52.446Z",
+    "notes": "Flu symptoms",
+    "diagnosis": "Influenza",
+    "prescriptions": [],
+    "testResultIds": [],
+    "createdAt": "2026-02-07T21:06:52.452Z"
+  }
+]

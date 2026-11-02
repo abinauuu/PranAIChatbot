@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mldlbck8z4juanuogt",
+    "patientId": "mlctub7vzb3xz9no8d",
+    "type": "PHQ9",
+    "score": 1,
+    "level": "None-minimal",
+    "severity": "low",
+    "answers": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "date": "2026-02-08T10:18:20.888Z"
+  },
+  {
+    "id": "mlkm97kw872686a73rw",
+    "patientId": "mleiw7b6fiji4ywrw67",
+    "type": "PHQ9",
+    "score": 12,
+    "level": "Moderate",
+    "severity": "medium",
+    "answers": [
+      1,
+      0,
+      1,
+      3,
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "date": "2026-02-13T08:19:03.968Z"
+  }
+]

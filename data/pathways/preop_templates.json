@@ -1,0 +1,19 @@
+{
+  "default": {
+    "title": "General pre-operative checklist",
+    "items": [
+      { "id": "fasting", "label": "Confirm fasting instructions with your care team" },
+      { "id": "medications", "label": "Review which home medications to hold or continue" },
+      { "id": "transport", "label": "Arrange a ride home after the procedure" },
+      { "id": "documents", "label": "Bring ID, insurance card, and advance directives if applicable" }
+    ]
+  },
+  "orthopedic": {
+    "title": "Orthopedic / joint surgery",
+    "items": [
+      { "id": "pt", "label": "Pre-register for physical therapy if recommended" },
+      { "id": "equipment", "label": "Obtain assistive devices (walker, shower chair) if prescribed" },
+      { "id": "home_prep", "label": "Prepare home: clear pathways, ready ice packs" }
+    ]
+  }
+}

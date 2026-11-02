@@ -1,0 +1,203 @@
+{
+    "total_knee_replacement": {
+        "title": "Total Knee Replacement",
+        "duration_days": 42,
+        "videos": [
+            {
+                "title": "Educational: early mobility and ankle pumps (confirm exercises with your care team)",
+                "url": "https://www.youtube.com/embed/5y_KaBXCIF0"
+            }
+        ],
+        "instructions": {
+            "general": "Keep the wound clean and dry. Use your walker as instructed.",
+            "warning_signs": [
+                "Fever higher than 101°F (38.3°C)",
+                "Uncontrolled pain",
+                "Redness or discharge at the incision site",
+                "Calf pain or swelling (sign of blood clot)"
+            ]
+        },
+        "timeline": [
+            {
+                "day": 1,
+                "title": "Hospital Recovery",
+                "tasks": [
+                    "Stand and take a few steps with a walker",
+                    "Ankle pump exercises every hour",
+                    "Pain management medication"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Home Transition",
+                "tasks": [
+                    "Walk 5-10 minutes indoors",
+                    "Keep leg elevated when sitting",
+                    "Check incision for redness"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "First Week Milestone",
+                "tasks": [
+                    "Start physical therapy exercises",
+                    "Remove bandage if instructed",
+                    "Walk 15-20 minutes"
+                ],
+                "videos": [
+                    {
+                        "title": "Educational: seated knee exercises (only if approved by your surgeon or therapist)",
+                        "url": "https://www.youtube.com/embed/8FcQ402WL_0"
+                    }
+                ]
+            },
+            {
+                "day": 14,
+                "title": "Staple Removal Week",
+                "tasks": [
+                    "Visit doctor for staple removal",
+                    "Transition to cane if ready",
+                    "Scar massage (if approved)"
+                ]
+            },
+            {
+                "day": 30,
+                "title": "One Month Mark",
+                "tasks": [
+                    "Walk without assistive device (if safe)",
+                    "Driving (if approved and off narcotics)",
+                    "Stationary biking"
+                ]
+            }
+        ]
+    },
+    "appendectomy": {
+        "title": "Laparoscopic Appendectomy",
+        "duration_days": 14,
+        "instructions": {
+            "general": "Rest and avoid heavy lifting. Walk daily to prevent clots.",
+            "warning_signs": [
+                "Severe abdominal pain",
+                "Fever > 101°F",
+                "Vomiting or inability to eat"
+            ]
+        },
+        "timeline": [
+            {
+                "day": 1,
+                "title": "Immediate Recovery",
+                "tasks": [
+                    "Liquid diet",
+                    "Short walks around the room",
+                    "Deep breathing exercises"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Returning Normalcy",
+                "tasks": [
+                    "Switch to soft solid foods",
+                    "Shower (if bandages are waterproof)",
+                    "No lifting > 10 lbs"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Follow-up",
+                "tasks": [
+                    "Check incisions",
+                    "Return to light work/school",
+                    "Driving permitted if off pain meds"
+                ]
+            }
+        ]
+    },
+    "hip_replacement": {
+        "title": "Total Hip Replacement",
+        "duration_days": 42,
+        "instructions": {
+            "general": "Follow weight-bearing and positioning instructions from your team. Use assistive devices as directed.",
+            "warning_signs": [
+                "New calf pain or swelling in either leg",
+                "Fever over 101°F (38.3°C)",
+                "Increasing redness or drainage at the incision",
+                "Sudden severe hip pain or inability to bear weight"
+            ]
+        },
+        "timeline": [
+            {
+                "day": 1,
+                "title": "Early recovery",
+                "tasks": [
+                    "Ankle pumps and gentle foot movement as taught",
+                    "Pain medication as prescribed",
+                    "Avoid crossing legs or bending past limits given by your surgeon"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "First week",
+                "tasks": [
+                    "Short walks with walker or crutches as instructed",
+                    "Shower only if your team has cleared you",
+                    "Watch incision daily for changes"
+                ]
+            },
+            {
+                "day": 14,
+                "title": "Two weeks",
+                "tasks": [
+                    "Outpatient follow-up if scheduled",
+                    "Gradual increase in walking distance per therapist"
+                ]
+            },
+            {
+                "day": 30,
+                "title": "One month",
+                "tasks": [
+                    "Continue hip precautions until cleared",
+                    "Light daily activity as approved"
+                ]
+            }
+        ]
+    },
+    "cholecystectomy": {
+        "title": "Laparoscopic Cholecystectomy (Gallbladder)",
+        "duration_days": 14,
+        "instructions": {
+            "general": "Advance diet as tolerated. Walk several times daily. Avoid heavy lifting until cleared.",
+            "warning_signs": [
+                "Severe or worsening abdominal pain",
+                "Fever or chills",
+                "Yellowing of skin or eyes",
+                "Persistent vomiting"
+            ]
+        },
+        "timeline": [
+            {
+                "day": 1,
+                "title": "Immediate post-op",
+                "tasks": [
+                    "Clear liquids then light diet as tolerated",
+                    "Short walks every few hours while awake"
+                ]
+            },
+            {
+                "day": 3,
+                "title": "Home care",
+                "tasks": [
+                    "Shower if dressings allow; pat incisions dry",
+                    "No lifting over limit given by your surgeon (often ~10–15 lb)"
+                ]
+            },
+            {
+                "day": 7,
+                "title": "Follow-up",
+                "tasks": [
+                    "Return to desk or light activity if comfortable",
+                    "Keep follow-up appointment"
+                ]
+            }
+        ]
+    }
+}

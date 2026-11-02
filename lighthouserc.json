@@ -1,0 +1,25 @@
+{
+  "ci": {
+    "collect": {
+      "numberOfRuns": 1,
+      "settings": {
+        "preset": "desktop"
+      },
+      "startServerCommand": "npm run start",
+      "startServerReadyPattern": "localhost:3000",
+      "startServerReadyTimeout": 120000,
+      "url": [
+        "http://localhost:3000/",
+        "http://localhost:3000/chat",
+        "http://localhost:3000/patient/register"
+      ]
+    },
+    "assert": {
+      "assertions": {
+        "first-contentful-paint": ["error", { "maxNumericValue": 2800 }],
+        "largest-contentful-paint": ["error", { "maxNumericValue": 3200 }],
+        "total-blocking-time": ["warn", { "maxNumericValue": 600 }]
+      }
+    }
+  }
+}

@@ -1,0 +1,300 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Account {
+  id                 String  @id @default(cuid())
+  userId             String
+  type               String
+  provider           String
+  providerAccountId  String
+  refresh_token      String?  @db.Text
+  access_token       String?  @db.Text
+  expires_at         Int?
+  token_type         String?
+  scope              String?
+  id_token           String?  @db.Text
+  session_state      String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String?   @unique
+  emailVerified DateTime?
+  image         String?
+  mobile        String?   @unique
+  password      String?
+  age           String?
+  /// preferences JSON: notifications { email, sms, whatsapp }; whatsappOptInAt (ISO) required to send WhatsApp; whatsappPhone? (optional WA number, else mobile);
+  /// insurance { payerId, memberId, groupNumber? } (legacy); insurancePolicies[] { id, payerId, memberId, groupNumber? }; emergencyContact { name, phone, relation? };
+  /// careSupport { caregiverName?, caregiverPhone?, preferredPharmacy?, advanceDirectivesOnFile? }; careWorkflows { onboarding, preOperative, medications, cancerSupport, updatedAt? };
+  /// pediatric { dateOfBirth? } (legacy); pediatric.children[] { id, name?, dateOfBirth? } for multiple dependents / immunization per child
+  preferences   Json?
+  createdAt     DateTime  @default(now())
+
+  accounts       Account[]
+  sessions       Session[]
+  medicalHistory MedicalHistory?
+  insuranceVerificationLogs InsuranceVerificationLog[]
+}
+
+/// Patient-booked or ingested portal appointments (replaces file `data/db/appointments.json` when DATABASE_URL is set).
+model PortalAppointment {
+  id                    String    @id
+  patientId             String
+  patientName           String?
+  doctorType            String?
+  doctorName            String
+  providerId            String?
+  slot                  String
+  slotId                String?
+  symptoms              String?   @db.Text
+  urgency               String
+  appointmentType       String    @default("consultation")
+  vaccines              Json?
+  hospitalId            String?
+  hospitalName          String?
+  ehr                   Json?
+  source                String    @default("local")
+  syncStatus            String?
+  reminderAt            DateTime?
+  reminderSentAt        DateTime?
+  reminderFailureCount  Int       @default(0)
+  lastReminderError     String?   @db.Text
+  lastReminderAttemptAt DateTime?
+  status                String    @default("Booked")
+  cancelledAt           DateTime?
+  createdAt             DateTime
+  ehrError              String?   @db.Text
+  /// Medbot client thread id when the booking was started from chat (links to Chat.threadId for resume).
+  sourceChatThreadId    String?
+
+  @@index([patientId, createdAt])
+  @@index([doctorName])
+  @@index([status])
+  @@map("portal_appointments")
+}
+
+/// Specialist referral created by a doctor; patient books against it from the portal.
+model Referral {
+  id                    String   @id @default(cuid())
+  patientId             String
+  patientName           String?
+  specialty             String
+  reason                String?
+  notes                 String?  @db.Text
+  status                String   @default("pending")
+  referringDoctorId     String?
+  referringDoctorName   String?
+  bookedAppointmentId   String?
+  createdAt             DateTime @default(now())
+  updatedAt             DateTime @updatedAt
+
+  @@index([patientId, createdAt])
+  @@index([status])
+}
+
+/// Append-only record when a patient accepts a consent document (compliance trail).
+model ConsentAudit {
+  id          String   @id @default(cuid())
+  userId      String
+  documentKey String
+  version     String
+  acceptedAt  DateTime @default(now())
+  ipHash      String?
+  meta        Json?
+
+  @@index([userId, acceptedAt])
+}
+
+model InsuranceVerificationLog {
+  id                String   @id @default(cuid())
+  userId            String
+  payerId           String
+  /// Last 4 chars of member id (or masked) — not full PHI
+  memberIdSuffix    String?
+  dateOfService     String?
+  eligibilityStatus String?
+  coverageSummary   Json?
+  mock              Boolean
+  /// Set when the whole verify request fails (e.g. eligibility error)
+  errorCode         String?
+  /// Set when eligibility succeeded but coverage call failed
+  coverageErrorCode String?
+  eligibilityLatencyMs Int?
+  coverageLatencyMs    Int?
+  upstreamCorrelationId String?
+  createdAt         DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}
+
+model MedicalHistory {
+  id                String   @id @default(cuid())
+  userId            String   @unique
+  chronicConditions String[]
+  allergies         String[]
+  surgeries         Json[]   
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+model Doctor {
+  id           String   @id @default(cuid())
+  username     String   @unique
+  passwordHash String
+  name         String
+  type         String
+  active       Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  /// Slug for patient booking (e.g. cardiologist). Null = portal login only, not listed for patients.
+  specialtySlug   String?
+  hospital        String?
+  location        String?
+  experience      String?
+  specialization  String?
+  /// Optional map coordinates for patient directory (WGS84).
+  latitude        Float?
+  longitude       Float?
+
+  @@index([active, specialtySlug])
+}
+
+/// Persists clinical chat workflow routing (thread survives refresh when client sends stable threadId).
+model ChatWorkflowState {
+  id                String   @id @default(cuid())
+  threadId          String   @unique
+  userId            String?
+  currentWorkflow   String   @default("GENERAL")
+  step              String?
+  data              Json     @default("{}")
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([userId])
+}
+
+/// Care-transition handoff (distinct from booking conversation summary).
+model ClinicalHandoff {
+  id                   String   @id @default(cuid())
+  patientId            String
+  authorDoctorUsername String?
+  fromRole             String
+  toRole               String
+  encounterContext     String?  @db.Text
+  summaryStructured    Json?
+  freeText             String?  @db.Text
+  createdAt            DateTime @default(now())
+
+  @@index([patientId, createdAt])
+}
+
+model VitalReading {
+  id         String   @id @default(cuid())
+  patientId  String
+  type       String
+  value      String
+  unit       String?
+  context    String?
+  recordedAt DateTime @default(now())
+  source     String   @default("patient")
+
+  @@index([patientId, recordedAt])
+}
+
+/// PHQ-9 / GAD-7 screening rows (replaces `data/db/mental_health_assessments.json` when using PostgreSQL).
+model MentalHealthAssessment {
+  id         String   @id @default(cuid())
+  patientId  String
+  type       String
+  score      Int
+  level      String
+  severity   String
+  answers    Json?
+  recordedAt DateTime @default(now())
+
+  @@index([patientId, recordedAt])
+  @@map("mental_health_assessments")
+}
+
+model CareAlert {
+  id         String    @id @default(cuid())
+  patientId  String
+  type       String
+  vitalType  String?
+  message    String
+  severity   String    @default("warn")
+  resolvedAt DateTime?
+  createdAt  DateTime  @default(now())
+
+  @@index([patientId, resolvedAt])
+}
+
+model MedicationListSnapshot {
+  id         String   @id @default(cuid())
+  patientId  String
+  source     String
+  items      Json
+  capturedAt DateTime @default(now())
+  label      String?
+
+  @@index([patientId, capturedAt])
+}
+
+model MedicationReconciliationSession {
+  id               String   @id @default(cuid())
+  patientId        String
+  snapshotBeforeId String?
+  snapshotAfterId  String?
+  diff             Json?
+  status           String   @default("draft")
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@index([patientId])
+}
+
+/// Stateful pathway progress (pre-op, postpartum triage, cancer milestones).
+model PatientPathwayProgress {
+  id          String   @id @default(cuid())
+  patientId   String
+  pathwayType String
+  pathwayKey  String
+  progress    Json
+  updatedAt   DateTime @updatedAt
+
+  @@unique([patientId, pathwayType, pathwayKey])
+  @@index([patientId])
+}

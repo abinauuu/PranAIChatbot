@@ -1,0 +1,13 @@
+[
+  {
+    "id": "eef4fbf3-312f-4b87-b2ca-6508aaa41c38",
+    "patientId": "mkaypr8pl864i1x9kh",
+    "visitId": "current-session",
+    "type": "Lab Report",
+    "fileName": "Flu Test",
+    "fileUrl": "https://example.com/files/Flu-Test.pdf",
+    "date": "2026-02-07T21:06:51.005Z",
+    "doctorName": "Dr. Admin",
+    "createdAt": "2026-02-07T21:06:51.005Z"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "mkoh2l3hqny2b45xl8s",
+    "patientId": "mkocpbol6d5wlgikdu6",
+    "patientName": "John Doe",
+    "doctorName": "Dr. AI",
+    "diagnosis": "Angina",
+    "medicines": "Aspirin",
+    "notes": "Rest",
+    "attachments": [],
+    "createdAt": "2026-01-21T20:25:19.181Z"
+  },
+  {
+    "id": "mkoifyy97gfbgk7okyj",
+    "patientId": "test_p1",
+    "patientName": "John",
+    "doctorName": "Dr. Test",
+    "doctorType": "General",
+    "medicines": "",
+    "notes": "Patient advised rest",
+    "attachments": [],
+    "createdAt": "2026-01-21T21:03:43.281Z"
+  },
+  {
+    "id": "ml5gbfmzo16xd3ysa8l",
+    "patientId": "mkfdsfoxp6svvzd106e",
+    "patientName": "123",
+    "doctorName": "Dr. Patil",
+    "doctorType": "General Physician",
+    "diagnosis": "Viral Fever ",
+    "medicines": "Take PCM twice a day",
+    "notes": "",
+    "attachments": [],
+    "createdAt": "2026-02-02T17:36:17.387Z"
+  }
+]
